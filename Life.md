@@ -8,7 +8,7 @@ From the [[SolSeedCreed/CallAndResponse|SolSeedCreed]]
 
 Life puts atoms together in very interesting ways. One configuration of atoms gives us an ant carrying a leaf many times larger than itself. From another configuration we get an eagle slipping gracefully through the sky. Yet another configuration becomes a person who feels, thinks, and loves.
 
-Without Life, the energy from our sun simply [[Life Slows Entropy|bounces off the planet]]. Life literally collects the energy Sol sends to earth, and stores it up for future use. Plants take energy from Sol and convert it into denser, more storable forms. The sugars and fats that our bodies burn are little pools of energy that originally came from our sun.
+Without Life, the energy from our sun simply [bounces off the planet](/Life-Slows-Entropy). Life literally collects the energy Sol sends to earth, and stores it up for future use. Plants take energy from Sol and convert it into denser, more storable forms. The sugars and fats that our bodies burn are little pools of energy that originally came from our sun.
 
 Ants carrying, eagles soaring, people loving … none of these would exist without Life’s awesome capacity for organizing matter.
 
